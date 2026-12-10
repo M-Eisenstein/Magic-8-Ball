@@ -5,7 +5,7 @@ Ask a yes-or-no question and get an answer from the Magic-8 Ball.
 ## Ways to ask
 
 ### On the website
-Visit [the Magic-8 Ball website](TBT), type your question and see what it says.
+Visit [the Magic-8 Ball website](https://m-eisenstein.github.io/Magic-8-Ball/), type your question and see what it says.
 
 ### With Python
 1. Install Python 3.
