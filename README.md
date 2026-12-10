@@ -1,4 +1,4 @@
-## Magic-8 Ball
+# Magic-8 Ball
 
 Ask a yes-or-no question and get an answer from the Magic-8 Ball.
 
